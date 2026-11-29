@@ -8,13 +8,17 @@
 
 ## 仓库信息
 
-- **所有者**：Xiaolong303
-- **默认分支**：`main`
-- **可见性**：公开（Public）
+- 所有者：Xiaolong303
+- 默认分支：main
+- 可见性：公开（Public）
 
 ## 克隆到本地
 
-```bash
 git clone https://github.com/Xiaolong303/hello-world.git
 cd hello-world
-plaintext
+
+## 后续计划
+
+- [ ] 添加更多示例文件
+- [ ] 练习提交（commit）和推送（push）
+- [ ] 创建第一个分支和 Pull Request
